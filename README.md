@@ -169,7 +169,7 @@ O Streamlit disponibilizará o dashboard no navegador, permitindo consultar os r
 - [ ] Testar SMOTE / undersampling (`imbalanced-learn`)
 - [ ] Ajuste de hiperparâmetros (`GridSearchCV` ou `RandomizedSearchCV`)
 - [ ] Adicionar um 4º modelo (ex.: Gradient Boosting)
-- [ ] Preencher a tabela de resultados e gráficos neste README
+- [X] Preencher a tabela de resultados e gráficos neste README
 - [ ] Gravar GIF do dashboard
 - [ ] Relatório e apresentação final
 
