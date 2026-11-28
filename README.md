@@ -81,7 +81,17 @@ Os resultados indicam que o Random Forest foi o modelo com melhor capacidade de 
 
 **Observação:** o experimento independente utiliza menos dados para treinamento (60%, contra 80% no OOF). Portanto, diferenças entre os resultados não devem ser atribuídas exclusivamente à metodologia de validação.
 
-_Adicionar aqui `results/pr_curves.png` e um GIF do dashboard em `images/`._
+### Resultados visuais — Experimento OOF
+
+A imagem abaixo reúne as métricas dos modelos, as matrizes de confusão e as curvas Precision-Recall obtidas no experimento com validação cruzada.
+
+![Resultados do experimento OOF](images/experimento_oof.png)
+
+### Resultados visuais — Experimento independente
+
+A imagem abaixo apresenta os mesmos indicadores para o experimento independente, permitindo comparar os resultados entre as duas estratégias de avaliação.
+
+![Resultados do experimento independente](images/experimento_independente.png)
 
 ## Dashboard Interativo
 
