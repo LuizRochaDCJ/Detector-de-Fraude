@@ -23,6 +23,7 @@ from src.data import (
 )
 from src.evaluate import (
     compute_metrics,
+    compute_confusion_metrics,
     find_best_threshold,
     plot_confusion,
     plot_pr_curves,
@@ -77,6 +78,14 @@ def run_independent_experiment(X, y, args):
             test_score,
             threshold=threshold,
         )
+
+        confusion_metrics = compute_confusion_metrics(
+            y_test,
+            test_score,
+            threshold=threshold,
+        )
+
+        test.update(confusion_metrics)
 
         row = {"model": name, "threshold": threshold}
         row.update({f"validation_{k}": v for k, v in validation.items()})
@@ -192,6 +201,14 @@ def main():
             score,
             threshold=best_threshold,
         )
+
+        confusion_metrics = compute_confusion_metrics(
+            y_test,
+            score,
+            threshold=best_threshold,
+        )
+
+        test.update(confusion_metrics)
 
         row = {
             "model": name,
